@@ -1,0 +1,3 @@
+pytest
+requests
+pytest-postgresql  # или любой другой адаптер, но для простоты используем sqlite3 (встроен)
